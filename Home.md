@@ -1,1 +1,1 @@
-[[https://github.com/developer500/marathonSplit/master/initial.png|alt=initial]]
+[[https://github.com/developer500/marathonSplit/initial.png|alt=initial]]
